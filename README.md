@@ -1,6 +1,6 @@
 # Car Data Analysis Dashboard
 
-Power BI dashboard analysing 50,000 cars by sales, service and insurance data.
+Power BI dashboard analysing 50,000 cars by fuel type, model, transmission and sales.
 
 **Tools:** MySQL, Power BI
 
@@ -10,4 +10,13 @@ Power BI dashboard analysing 50,000 cars by sales, service and insurance data.
 
 ## Dashboard
 
+- **Summary cards:** total cars, total sales, brands, fuel types and models
+- **Cars by fuel type:** bar chart
+- **Sales by year:** column chart
+- **Cars by model:** donut chart
+- **Cars by transmission:** pie chart
+
 ## Key Insights
+
+- Diesel was the most common fuel type (10,166 cars), closely followed by electric (10,149).
+- Manual and automatic cars were almost equal, at about 50% each.
